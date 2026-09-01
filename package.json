@@ -1,6 +1,6 @@
 {
   "name": "bongo-cat",
-  "version": "2.6.0",
+  "version": "2.7.0",
   "type": "module",
   "private": true,
   "scripts": {
@@ -24,5 +24,8 @@
     "open": "^10.1.2",
     "prettier": "^3.5.3"
   },
-  "license": "GPL-3.0-only"
+  "license": "GPL-3.0-only",
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
 }
