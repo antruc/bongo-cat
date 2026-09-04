@@ -4,8 +4,8 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "prettier": "npx prettier src --check",
-    "lint": "npx eslint src",
+    "prettier": "npx prettier src android.js esbuild.js *.config.js --check",
+    "lint": "npx eslint src android.js esbuild.js *.config.js",
     "format": "npm run lint -- --fix && npm run prettier -- --write",
     "build:cordova": "cd cordova && cordova platform add android && cd -",
     "build": "node esbuild.js && npm run build:cordova && node android.js",
