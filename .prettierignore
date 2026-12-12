@@ -1,9 +1,6 @@
-cordova
-www
+dist
+android
 public
 
 # Ignore all HTML files:
 **/*.html
-
-# Ignore all XML files:
-**/*.xml

@@ -5,6 +5,7 @@ const bongo = {
     let buttonElm = document.querySelector(`[data-sound="${sound}"]`)
     buttonElm.classList.toggle('is-active')
   },
+  // Each paw has two images, up and down: toggling both swaps them.
   togglePaw(paw) {
     let paws = document.querySelectorAll(`.${paw}`)
     paws.forEach((i) => {

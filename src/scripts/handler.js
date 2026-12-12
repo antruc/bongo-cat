@@ -6,6 +6,8 @@ const handler = {
     let dataSound = event.target.dataset.sound
     let dataPaw = event.target.dataset.paw
     if (dataSound && dataPaw) {
+      // Stops the mouse events the browser fires after a touch, which would
+      // play the sound twice.
       event.preventDefault()
       if (event.type === 'touchstart' || event.type === 'mousedown') {
         bongo.tap(dataSound, dataPaw)

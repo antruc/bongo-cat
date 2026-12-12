@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bongo Cat</string>
+    <string name="title_activity_main">Bongo Cat</string>
+    <string name="package_name">bmf.bongo.cat</string>
+    <string name="custom_url_scheme">bmf.bongo.cat</string>
+</resources>

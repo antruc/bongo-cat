@@ -1,9 +1,11 @@
 export default function onEvent(name, listener) {
-  // Add more than one EventListener
+  // Several events can be given separated by spaces
   if (/\s/.test(name)) {
     let names = name.split(' ')
     names.forEach((i) => {
-      document.addEventListener(i, listener, { passive: false }) // Stop logging
+      // Touch listeners on document are passive by default, and a passive
+      // listener cannot call preventDefault (see handler.onTap).
+      document.addEventListener(i, listener, { passive: false })
     })
   } else {
     document.addEventListener(name, listener, false)

@@ -1,3 +1,5 @@
+// Instrument name: index of its last sound. "bongo: 1" loads bongo0.mp3 and
+// bongo1.mp3 from public/mp3.
 const instruments = {
   bongo: 1,
   piano: 9,

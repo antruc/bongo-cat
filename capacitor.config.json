@@ -1,0 +1,10 @@
+{
+  "appId": "bmf.bongo.cat",
+  "appName": "Bongo Cat",
+  "webDir": "dist",
+  "plugins": {
+    "SystemBars": {
+      "hidden": true
+    }
+  }
+}
