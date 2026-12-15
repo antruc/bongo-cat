@@ -1,11 +1,9 @@
-<img src="android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="96" alt="Bongo Cat app icon">
-
 # Bongo Cat
 
 Play 18 instruments and sounds with Bongo Cat on Android: bongos, piano,
 marimba, ukulele, harp, drums and more.
 
-**[Get it on Google Play](https://play.google.com/store/apps/details?id=bmf.bongo.cat)**
+[<img src="badge_play.png" alt="Get it on Google Play" height="48">](https://play.google.com/store/apps/details?id=bmf.bongo.cat)
 
 - Works offline and does not request internet access
 - No ads, no analytics, no data collection
@@ -35,10 +33,10 @@ bun run open     # or open the project in Android Studio
 
 ## Release
 
-1. Update `version` in `package.json`.
-2. Update `versionName` and raise `versionCode` in `android/app/build.gradle`.
-3. Run `bun run deploy`.
-4. In Android Studio, use **Build > Generate Signed App Bundle**.
+1. Update `version` in `package.json`
+2. Update `versionName` and raise `versionCode` in `android/app/build.gradle`
+3. Run `bun run deploy`
+4. In Android Studio, use **Build > Generate Signed App Bundle**
 
 ## Credits
 
