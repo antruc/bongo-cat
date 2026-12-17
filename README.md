@@ -3,7 +3,7 @@
 Play 18 instruments and sounds with Bongo Cat on Android: bongos, piano,
 marimba, ukulele, harp, drums and more.
 
-[<img src="badge_play.png" alt="Get it on Google Play" height="48">](https://play.google.com/store/apps/details?id=bmf.bongo.cat)
+[<img src="docs/badge_play.png" alt="Get it on Google Play" height="48">](https://play.google.com/store/apps/details?id=bmf.bongo.cat)
 
 - Works offline and does not request internet access
 - No ads, no analytics, no data collection
